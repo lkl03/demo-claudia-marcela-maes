@@ -1,2 +1,7 @@
-# demo-claudia-marcela-maes
-Demo web para Claudia Marcela Maes — diseñada por eterlab.
+# Claudia Marcela Maes
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
